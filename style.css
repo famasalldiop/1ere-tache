@@ -84,3 +84,9 @@ ul{
 img{
     width: 150px;
 }
+.image2{
+        width:450px;
+    max-width:100%;
+    border-radius:20px;
+    margin-top:30px;
+}
